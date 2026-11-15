@@ -1,0 +1,61 @@
+#bidang-keahlian{
+    margin-top: 80px;
+}
+
+#bidang-keahlian h2{
+  text-align: center;
+  margin-top: 60px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.list-bidang-keahlian{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 35px;
+}
+
+.skill-card{
+    background: white;
+    border-radius: 30px;
+    padding: 40px 30px;
+    text-align: center;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.skill-card img{
+    width: 65px;
+    margin-bottom: 25px;
+}
+
+.skill-card h3{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.skill-card p{
+    font-size: 24px;
+    line-height: 1.5;
+    font-family: 'Poppins-SemiBold';
+}
+
+.skill-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 22px rgba(0,0,0,0.15);
+}
+
+@media(max-width:768px){
+    .list-bidang-keahlian{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .skill-card{
+        width: 100%;
+    }
+}

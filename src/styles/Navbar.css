@@ -1,0 +1,158 @@
+.navbar{
+    width: 100%;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsl(220, 98%, 19%);
+}
+
+.navbar-left{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navbar-logo img{
+    width: 85px;
+    height: auto;
+}
+
+.navbar-links{
+    display: flex;
+    gap: 60px;
+}
+
+.navbar-links a{
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar-links a:hover{
+    color:#007bff;
+}
+
+.navbar-links .active{
+    font-family: 'Poppins-ExtraBold';
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-icons{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 6px;
+}
+
+.navbar-icons button{
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color:white;
+}
+
+.profile-container{
+    position: relative;
+}
+
+.profile-dropdown{
+    position: absolute;
+    top: 75px;
+    right: 0;
+    width: 170px;
+    background-color: #E1EBF7;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 100;
+}
+
+.profile-dropdown a{
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 18px 25px;
+    text-decoration: none;
+    color: #01205F;
+    font-weight: 600;
+    background-color: transparent;
+    transition: background-color 0.25s ease;
+}
+
+.profile-dropdown a:hover{
+    background-color: rgba(1,32,95,0.1);
+}
+
+.hamburger{
+    display: none;
+}
+
+.hamburger-container{
+    position: relative;
+}
+
+.menu-dropdown{
+    position: absolute;
+    top: 75px;
+    right: 0;
+    width: 220px;
+    background-color: #E1EBF7;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-dropdown a{
+    text-decoration: none;
+    color:#01205F;
+    padding: 18px 25px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.menu-dropdown a:hover{
+    background-color: rgba(1,32,95,0.1);
+}
+
+@media(max-width:1024px){
+    .navbar{
+        padding:16px 30px;
+    }
+
+    .navbar-links{
+        display:none;
+    }
+
+    .hamburger{
+        display:block;
+    }
+}
+
+@media(max-width:576px){
+    .navbar{
+        padding:16px 20px;
+    }
+
+    .navbar-logo img{
+        width:70px;
+    }
+
+    .navbar-icons button{
+        width:40px;
+        height:40px;
+    }
+}

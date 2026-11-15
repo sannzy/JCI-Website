@@ -1,0 +1,80 @@
+#penghargaan {
+    margin-top: 80px;
+}
+
+#penghargaan h2 {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.list-penghargaan{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 35px;
+}
+
+.award-card{
+    background-color: white;
+    border-radius: 30px;
+    padding: 35px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    transition: 0.3s;
+}
+
+.award-card:nth-child(1){
+    grid-column: 1 / span 2;
+}
+
+.award-card:nth-child(2){
+    grid-column: 3 / span 2;
+}
+
+.award-card:nth-child(3){
+    grid-column: 5 / span 2;
+}
+
+.award-card:nth-child(4){
+    grid-column: 2 / span 2;
+}
+
+.award-card:nth-child(5){
+    grid-column: 4 / span 2;
+}
+
+.award-card img{
+    width: 55px;
+    margin-bottom: 14px;
+}
+
+.award-card h3{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.award-card p{
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+.award-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 22px rgba(0,0,0,0.15);
+}
+
+@media(max-width:768px){
+    .list-penghargaan{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .award-card{
+        width: 100%;
+    }
+}

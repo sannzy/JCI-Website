@@ -1,0 +1,15 @@
+.wrapper{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.card-container {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.navbar{
+    position: relative;
+    z-index: 999;
+}

@@ -1,0 +1,177 @@
+.hero{
+    background-color: #E9EEF5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+    overflow: hidden;
+    position: relative;
+    min-height: 700px;
+}   
+
+.hero-content span{
+    font-size: 64px;
+    font-style: italic;
+    font-family: 'Poppins-Light';
+}
+
+.hero-content strong{
+    font-size: 64px;
+    font-family: 'Poppins-Regular';
+    display: block;
+    padding-left: 90px;
+}
+
+.hero-content p{
+    font-size: 24px;
+    line-height: 1.7;
+    max-width: 850px;
+    padding-bottom: 15px;
+    font-family: 'Poppins-SemiBold';
+}
+
+.hero button{
+    width: 850px;
+    height: 60px;
+    border: none;
+    border-radius: 50px;
+    background: #00256D;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover{
+    transform: scale(1.03);
+    background-color: #5A81FA;
+}
+
+.drone-image{
+    width: 45%;
+    position: relative;
+    height: 500px;
+}
+
+.drone-image img{
+    transition: all 0.5s ease-out;
+}
+
+.hero-circle{
+    position: absolute;
+    width: 750px;
+    height: 750px;
+    background:#00256D;
+    border-radius: 50%;
+    right: -400px;
+    top: -120px;
+    z-index: 1;
+}
+
+.img{
+    position: absolute;
+    z-index: 2;
+}
+
+.banner1 .drone-2{
+    width: 450px;
+    top: -250px;
+    right: -230px;
+}
+
+
+.banner1 .drone-3{
+    width: 410px;
+    top: 300px;
+    right: -230px;
+}
+
+.banner2 .drone-1{
+    width: 500px;
+    top: 270px;
+    right: -250px;
+}
+
+.banner2 .drone-2{
+    width: 450px;
+    bottom: -2px;
+}
+
+.banner2 .drone-3{
+    width: 410px;
+    top: -220px;
+    right: -230px;
+}
+
+.banner3 .drone-1{
+    width: 500px;
+    top: -270px;
+    right: -250px;
+}
+
+.banner3 .drone-2{
+    width: 450px;
+    top: 300px;
+    right: -230px;
+}
+
+.banner3 .drone-3{
+    width: 400px;
+    top: 50px;
+    left: 20px;
+}
+
+@media(max-width:1200px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 80px 40px;
+        min-height: auto;
+    }
+
+    .hero-content{
+        width: 100%;
+    }
+
+    .hero-content strong{
+        padding-left: 0;
+    }
+
+    .hero-content p{
+        max-width: 100%;
+    }
+
+    .hero button{
+        width: 100%;
+        max-width: 700px;
+    }
+
+    .drone-image{
+        display: none;
+    }
+}
+
+@media(max-width:768px){
+    .hero{
+        padding: 60px 25px;
+    }
+
+    .hero-content span, .hero-content strong{
+        font-size: 42px;
+    }
+
+    .hero-content p{
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .hero button{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .drone-image, .hero-circle{
+        display: none;
+    }
+}

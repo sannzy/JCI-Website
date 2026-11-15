@@ -1,0 +1,107 @@
+.best-drone-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.best-drone-content{
+    width: 60%;
+}
+
+.best-drone-container img{
+    width: 700px;
+    object-fit: contain;
+    transform: translateX(-50px);
+    transition: 0.3s ease;
+}
+
+.best-drone-container img:hover{
+    transform: translateX(-50px) scale(1.03);
+}
+
+.best-drone-content h2{
+    font-size: 48px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+.best-drone-content ul{
+    padding-left: 30px;
+    margin-bottom: 40px;
+}
+
+.best-drone-content li{
+    font-size: 24px;
+    line-height: 1.8;
+    font-family: 'Poppins-SemiBold';
+}
+
+.best-drone-content button{
+    width: 550px;
+    height: 60px;
+    border: none;
+    border-radius: 50px;
+    background: #00256D;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.best-drone-content button:hover{
+    transform: scale(1.03);
+    background-color: #5A81FA;
+}
+
+@media(max-width:1200px){
+    .best-drone-container{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 80px;
+    }
+
+    .best-drone-content{
+        width: 100%;
+    }
+
+    .best-drone-container img{
+        width: 550px;
+        transform: none;
+    }
+
+    .best-drone-content ul{
+        text-align: left;
+    }
+
+    .best-drone-content button{
+        width: 100%;
+        max-width: 550px;
+    }
+}
+
+@media(max-width:768px){
+    .best-drone-container{
+        gap: 20px;
+    }
+
+    .best-drone-container img{
+        width: 350px;
+    }
+
+    .best-drone-content h2{
+        font-size: 34px;
+    }
+
+    .best-drone-content li{
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .best-drone-content button{
+        width: 100%;
+        font-size: 20px;
+    }
+}
