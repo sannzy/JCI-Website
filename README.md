@@ -113,8 +113,6 @@ JCI/
 - **App.jsx** – Handles the main application structure and routing.
 - **main.jsx** – Serves as the entry point of the React application.
 
----
-
 ## 🚀 Installation
 
 To run this project locally, follow these steps:
