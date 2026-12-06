@@ -1,18 +1,15 @@
 # JCI
 
 <p align="center">
-  <strong>Explore Innovation. Discover Your Next Drone.</strong>
+  A drone e-commerce and community platform designed to provide an engaging experience for users to explore drone products, discover online stores, and connect with other drone enthusiasts. This project combines a fully implemented website with an interactive UI/UX prototype designed in Figma, focusing on intuitive navigation, user-centered design, and interactive features.
 </p>
 
-<p align="center">
-  A drone-focused web platform designed to provide users with an intuitive and interactive experience for exploring drone products, discovering stores, and connecting through a community forum.
-</p>
+---
 
-<p align="center">
-  <a href="#">Live Website</a>
-  ·
-  <a href="#">Repository</a>
-</p>
+## 🔗 Project Links
+
+- **Live Website:** [JCI Website (Vercel)](https://jci-website-phi.vercel.app/)
+- **Figma Prototype:** [Explore the Interactive Prototype](https://www.figma.com/proto/9kZt2jgfge8FWlZDnq1iu0/Project-LAB-HCI?node-id=2002-1497&p=f&t=0HB8LIYepWAv2Mj5-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2002%3A1497)
 
 ---
 
@@ -283,5 +280,5 @@ This project was developed for educational purposes as part of the Human-Compute
 ---
 
 <p align="center">
-  <strong>JCI — Explore Drones. Connect with the Community.</strong>
+  <strong>Explore Innovation. Discover Your Next Drone.</strong>
 </p>
