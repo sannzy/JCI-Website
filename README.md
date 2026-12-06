@@ -168,7 +168,6 @@ npm run build
 | **Project Name** | JCI |
 | **Project Type** | Individual Project |
 | **Course** | Human-Computer Interaction (HCI) |
-| **Semester** | 5th Semester |
 | **Academic Period** | Odd Semester 2025 |
 | **Development** | Individual |
 | **Application Type** | Web Application |
