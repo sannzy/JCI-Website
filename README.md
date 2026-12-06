@@ -102,29 +102,21 @@ JCI follows a frontend-based web application architecture built with React.
 
 The application uses a component-based structure, where pages are divided into reusable components and supported by separate data and styling files.
 
-```text
-┌─────────────────────┐
-│        User         │
-└──────────┬──────────┘
-           │
-           ▼
-┌─────────────────────┐
-│      JCI Website    │
-│    React + Vite     │
-└──────────┬──────────┘
-           │
-     ┌─────┼──────┐
-     ▼     ▼      ▼
-┌────────┐ ┌──────┐ ┌──────────┐
-│ Pages  │ │ Data │ │Components│
-└────────┘ └──────┘ └──────────┘
-           │
-           ▼
-┌─────────────────────┐
-│  Interactive User   │
-│     Interface       │
-└─────────────────────┘
-```
+User
+  │
+  ▼
+JCI Website (React + Vite)
+  │
+  ├── Pages
+  │
+  ├── Data
+  │
+  └── Components
+  │
+  └── Styles
+  │
+  ▼
+Interactive User Interface
 
 The application primarily handles its functionality on the client side. Forum posts created during a session are stored using `sessionStorage`, while the contact form currently performs client-side validation.
 
