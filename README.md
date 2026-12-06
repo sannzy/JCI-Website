@@ -38,7 +38,7 @@ This project was developed as an individual final project for the Human-Computer
 | Figma | UI/UX design and prototyping |
 | Vercel | Website deployment |
 
-## System Architecture
+## 🏗️ System Architecture
 
 ```text
 User
